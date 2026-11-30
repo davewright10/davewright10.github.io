@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: en-US
-  baseUrl: davewright10.github.io
+  baseUrl: davianwright.com
   ignorePatterns:
     - private
     - templates
