@@ -1,3 +1,55 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Homepage: hide the duplicate page heading (the sidebar already shows the name)
+body[data-slug="index"] h1.article-title {
+  display: none;
+}
+
+// Homepage: plain terminal look for the intro block (no line numbers)
+body[data-slug="index"] article pre > code > [data-line]::before {
+  display: none;
+}
+
+// Section headings styled like shell comments
+article h2 {
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.35rem;
+  margin-top: 2.5rem;
+  &::before {
+    content: "# ";
+    color: var(--secondary);
+    font-family: var(--codeFont);
+    font-weight: 400;
+  }
+}
+
+// Terminal blocks
+article pre {
+  border-left: 3px solid var(--secondary);
+  border-radius: 6px;
+}
+
+// "How I Work" pipeline chips
+article p > code {
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+}
+
+// Tables: full width, quieter header
+article .table-container > table {
+  width: 100%;
+  margin: 1rem 0;
+}
+article th {
+  font-family: var(--headerFont);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gray);
+}
+
+// Comfortable reading width
+article {
+  max-width: 46rem;
+}
