@@ -20,24 +20,24 @@ configuration:
       code: JetBrains Mono
     colors:
       lightMode:
-        light: "#fbfaf9"
-        lightgray: "#e6e3e1"
-        gray: "#75706d"
-        darkgray: "#3d3a39"
-        dark: "#1f1d1c"
-        secondary: "#b3261e"
-        tertiary: "#2f6f6a"
-        highlight: rgba(179, 38, 30, 0.08)
-        textHighlight: "#ffe08a88"
+        light: "#121214"
+        lightgray: "#27272a"
+        gray: "#71717a"
+        darkgray: "#a1a1aa"
+        dark: "#fafafa"
+        secondary: "#f87171"
+        tertiary: "#fca5a5"
+        highlight: rgba(248, 113, 113, 0.10)
+        textHighlight: "#b38f0088"
       darkMode:
-        light: "#121314"
-        lightgray: "#2a2c2e"
-        gray: "#8a8f94"
-        darkgray: "#d6d8da"
-        dark: "#f1f2f3"
-        secondary: "#ff6b5e"
-        tertiary: "#5fb3a9"
-        highlight: rgba(255, 107, 94, 0.10)
+        light: "#121214"
+        lightgray: "#27272a"
+        gray: "#71717a"
+        darkgray: "#a1a1aa"
+        dark: "#fafafa"
+        secondary: "#f87171"
+        tertiary: "#fca5a5"
+        highlight: rgba(248, 113, 113, 0.10)
         textHighlight: "#b38f0088"
   links:
     markdownLinkResolution: shortest
@@ -58,7 +58,7 @@ plugins:
     enabled: true
     options:
       theme:
-        light: github-light
+        light: github-dark
         dark: github-dark
       keepBackground: false
     order: 20
@@ -192,14 +192,15 @@ plugins:
     layout:
       position: left
       priority: 10
+      display: mobile-only
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
       group: toolbar
   - source: "@quartz-community/reader-mode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 35
@@ -221,9 +222,28 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
+      links: {}
+      message: '<div class="profile-top"><a href="/" class="profile-photo"><img src="/assets/headshot.jpg" alt="Davian Wright" width="112" height="112"></a><div class="profile-whoami">[dave@rhel-prod ~]$ whoami</div><a href="/" class="profile-name">Davian Wright</a><div class="profile-role">Linux / Infrastructure Engineer</div><div class="profile-tagline">Learn it. Break it. Document it.</div></div>'
+    layout:
+      position: left
+      priority: 5
+      display: desktop-only
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links: {}
+      message: '<div class="profile-bottom"><a class="profile-resume" href="/assets/davian-wright-resume.pdf">Download Résumé</a><div class="profile-facts"><div><span>Next</span>RHCSA (EX200) · Jan 2027</div><div><span>Earned</span>Security+ · ISC2 CC</div><div><span>Based</span>Charlotte, NC · Open to relocation</div></div><div class="profile-links"><a href="https://github.com/davewright10">GitHub</a><a href="https://www.linkedin.com/in/davianw">LinkedIn</a><a href="mailto:dwright2198@gmail.com">Email</a></div></div>'
+    layout:
+      position: left
+      priority: 60
+      display: desktop-only
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
       links:
         GitHub: https://github.com/davewright10
         LinkedIn: https://www.linkedin.com/in/davianw
+        Email: mailto:dwright2198@gmail.com
     layout:
       position: footer
       priority: 50

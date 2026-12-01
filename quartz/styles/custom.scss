@@ -1,65 +1,243 @@
 @use "./variables.scss" as *;
 
-// Homepage: hide the duplicate page heading (the sidebar already shows the name)
+// =====================================================================
+// Theme: "Split Lab" — dark charcoal, red accent, pinned profile sidebar
+// =====================================================================
+
+:root {
+  --accent-strong: #dc2626;
+}
+
+body {
+  background: var(--light);
+}
+
+// ---------- Left sidebar: profile ----------
+.left.sidebar {
+  gap: 1.5rem;
+
+  // Footer plugin is reused for the profile blocks; hide its stock parts
+  footer {
+    margin: 0;
+    padding: 0;
+    opacity: 1;
+    text-align: left;
+    & > p:not(.footer-message),
+    & > ul {
+      display: none;
+    }
+    .footer-message {
+      margin: 0;
+    }
+  }
+}
+
+.profile-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+
+  .profile-photo {
+    background: none;
+    padding: 0;
+    margin-bottom: 1rem;
+    img {
+      width: 112px;
+      height: 112px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 3px solid var(--lightgray);
+      margin: 0;
+      display: block;
+    }
+  }
+  .profile-whoami {
+    font-family: var(--codeFont);
+    font-size: 0.8rem;
+    color: var(--gray);
+  }
+  .profile-name {
+    font-family: var(--headerFont);
+    font-size: 2.5rem;
+    line-height: 1.05;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--dark);
+    background: none;
+    padding: 0;
+  }
+  .profile-role {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #e4e4e7;
+  }
+  .profile-tagline {
+    font-family: var(--headerFont);
+    font-weight: 600;
+    color: var(--secondary);
+    margin-top: 0.35rem;
+  }
+}
+
+.profile-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+
+  .profile-resume {
+    align-self: flex-start;
+    background: var(--accent-strong);
+    color: #ffffff;
+    padding: 0.65rem 1.1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    &:hover {
+      background: #b91c1c;
+      color: #ffffff;
+    }
+  }
+  .profile-facts {
+    border-top: 1px solid var(--lightgray);
+    padding-top: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-family: var(--codeFont);
+    font-size: 0.75rem;
+    color: #d4d4d8;
+    span {
+      display: inline-block;
+      width: 4.5rem;
+      color: var(--gray);
+    }
+  }
+  .profile-links {
+    display: flex;
+    gap: 1.25rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    a {
+      color: #e4e4e7;
+      background: none;
+      padding: 0;
+      &:hover {
+        color: var(--secondary);
+      }
+    }
+  }
+}
+
+// ---------- Left sidebar: navigation (explorer) ----------
+.explorer {
+  .desktop-explorer {
+    display: none;
+  }
+  .explorer-ul {
+    gap: 0.25rem;
+  }
+  a.nav-file-title {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gray);
+    padding: 0.35rem 0;
+    &::before {
+      content: "";
+      width: 32px;
+      height: 1px;
+      background: #52525b;
+      transition: width 0.15s ease;
+    }
+    &:hover {
+      color: var(--dark);
+      &::before {
+        width: 48px;
+        background: var(--dark);
+      }
+    }
+    &.active {
+      color: var(--dark);
+      &::before {
+        width: 64px;
+        height: 2px;
+        background: var(--secondary);
+      }
+    }
+  }
+}
+
+// ---------- Article ----------
+article {
+  max-width: 46rem;
+  color: var(--darkgray);
+  line-height: 1.75;
+}
+
+// Homepage: name lives in the sidebar, so hide the page heading
 body[data-slug="index"] h1.article-title {
   display: none;
 }
 
-// Homepage: plain terminal look for the intro block (no line numbers)
-body[data-slug="index"] article pre > code > [data-line]::before {
-  display: none;
+h1.article-title {
+  font-family: var(--headerFont);
+  color: var(--dark);
+  letter-spacing: -0.02em;
 }
 
-// Section headings styled like shell comments
+// Section headings: small caps label with a line marker (matches the nav)
 article h2 {
-  border-bottom: 1px solid var(--lightgray);
-  padding-bottom: 0.35rem;
-  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--bodyFont);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dark);
+  margin: 3.5rem 0 1.25rem;
   &::before {
-    content: "# ";
-    color: var(--secondary);
-    font-family: var(--codeFont);
-    font-weight: 400;
+    content: "";
+    width: 32px;
+    height: 2px;
+    background: var(--secondary);
+    flex: 0 0 auto;
   }
+}
+
+article h3 {
+  font-family: var(--headerFont);
+  color: var(--dark);
+}
+
+article strong {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+article hr {
+  border-color: var(--lightgray);
 }
 
 // Terminal blocks
 article pre {
-  border-left: 3px solid var(--secondary);
-  border-radius: 6px;
+  background: #0c0c0e;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
 }
 
-// "How I Work" pipeline chips
-article p > code {
+// Inline code: keep whole; lines wrap between pieces
+article :not(pre) > code {
+  white-space: nowrap;
+  background: #18181b;
   border: 1px solid var(--lightgray);
   border-radius: 4px;
   padding: 0.1rem 0.4rem;
-}
-
-// Tables: full width, quieter header
-article .table-container > table {
-  width: 100%;
-  margin: 1rem 0;
-}
-article th {
-  font-family: var(--headerFont);
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--gray);
-}
-
-// Comfortable reading width
-article {
-  max-width: 46rem;
-}
-
-// ---------- Mobile ----------
-// Keep inline code (pipeline chips, hostnames) whole; lines wrap between them
-article :not(pre) > code {
-  white-space: nowrap;
-  display: inline-block;
-  margin: 0.15rem 0;
+  color: #e4e4e7;
 }
 
 // Code blocks wrap instead of forcing sideways scrolling
@@ -68,54 +246,171 @@ article pre > code {
   overflow-wrap: anywhere;
 }
 
-// Tables scroll inside their own box instead of breaking the page width
+// Tables
 article .table-container {
   overflow-x: auto;
 }
+article .table-container > table {
+  width: 100%;
+  margin: 1rem 0;
+}
+article th {
+  font-family: var(--bodyFont);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gray);
+}
+article td,
+article th {
+  border-color: var(--lightgray);
+}
 
-// Images never wider than the screen
 article img {
   max-width: 100%;
   height: auto;
 }
 
-@media all and #{$mobile} {
-  article th,
-  article td {
-    padding: 0.4rem 0.5rem;
-    font-size: 0.9rem;
+// ---------- Homepage blocks ----------
+.lab-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+a.lab-card {
+  display: block;
+  background: #18181b;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+  color: var(--darkgray);
+  font-weight: 400;
+  line-height: 1.6;
+  transition: border-color 0.15s ease;
+  &:hover {
+    border-color: #52525b;
+    background: #18181b;
   }
-  article h2 {
-    margin-top: 2rem;
+  .lab-card-term {
+    background: #0c0c0e;
+    padding: 0.9rem 1.1rem;
+    font-family: var(--codeFont);
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: var(--gray);
+    em {
+      font-style: normal;
+      color: var(--secondary);
+    }
+  }
+  .lab-card-body {
+    padding: 0.9rem 1.1rem 1.2rem;
+  }
+  .lab-card-tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray);
+    &.in-progress {
+      color: #fbbf24;
+    }
+  }
+  .lab-card-title {
+    margin-top: 0.3rem;
+    font-family: var(--headerFont);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--dark);
+  }
+  .lab-card-text {
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
   }
 }
 
-// ---------- Homepage headshot ----------
-article img.headshot {
-  float: right;
-  width: 144px;
-  height: 144px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin: 0.25rem 0 1rem 1.5rem;
-  border: 2px solid var(--lightgray);
-}
-@media all and #{$mobile} {
-  article img.headshot {
-    float: none;
-    display: block;
-    width: 112px;
-    height: 112px;
-    margin: 0.5rem auto 1.25rem;
+.pipeline {
+  margin-top: 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--codeFont);
+  font-size: 0.75rem;
+  color: #d4d4d8;
+  .pipeline-label {
+    color: var(--gray);
+    margin-right: 0.4rem;
   }
+  .arrow {
+    color: var(--secondary);
+  }
+}
+
+.xp {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  &.current {
+    background: #18181b;
+  }
+  .xp-date {
+    flex: 0 0 8rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--gray);
+    padding-top: 0.2rem;
+  }
+  .xp-body {
+    flex: 1 1 18rem;
+    min-width: 0;
+  }
+  .xp-title {
+    font-weight: 600;
+    color: var(--dark);
+    line-height: 1.5;
+  }
+  .xp-text {
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .xp-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    span {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--tertiary);
+      background: rgba(248, 113, 113, 0.1);
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+    }
+  }
+}
+
+.site-note {
+  margin-top: 3.5rem;
+  font-size: 0.8rem;
+  color: var(--gray);
 }
 
 // ---------- Resume header ----------
 article .resume-header {
   border: 1px solid var(--lightgray);
-  border-left: 3px solid var(--secondary);
-  border-radius: 6px;
-  padding: 1.1rem 1.25rem;
+  border-radius: 10px;
+  background: #18181b;
+  padding: 1.25rem 1.4rem;
   margin: 0.5rem 0 1.5rem;
 
   .rh-role {
@@ -126,7 +421,7 @@ article .resume-header {
   }
   .rh-meta {
     font-family: var(--codeFont);
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     color: var(--gray);
     margin-top: 0.2rem;
   }
@@ -143,24 +438,107 @@ article .resume-header {
     font-weight: 600;
   }
   a.rh-download {
-    background: var(--secondary);
-    color: var(--light);
-    padding: 0.45rem 1rem;
+    background: var(--accent-strong);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
     border-radius: 6px;
     &::before {
       content: "↓ ";
     }
     &:hover {
-      opacity: 0.88;
+      background: #b91c1c;
     }
   }
   a.rh-link {
-    color: var(--darkgray);
+    color: #e4e4e7;
     &:hover {
       color: var(--secondary);
     }
   }
   .external-icon {
+    display: none;
+  }
+}
+
+// ---------- Footer (bottom of page) ----------
+.center > footer {
+  opacity: 1;
+  color: var(--gray);
+  font-size: 0.8rem;
+}
+
+// ---------- Mobile ----------
+@media all and #{$mobile} {
+  article th,
+  article td {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.9rem;
+  }
+  article h2 {
+    margin-top: 2.5rem;
+  }
+  .xp .xp-date {
+    flex-basis: 100%;
+  }
+}
+
+// ---------- Fixes ----------
+a.lab-card .external-icon {
+  display: none;
+}
+article a.internal {
+  background: none;
+  padding: 0;
+}
+
+// Homepage intro shown only on phones (the sidebar holds it on desktop)
+.mobile-intro {
+  display: none;
+}
+@media all and #{$mobile} {
+  .mobile-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 1.5rem;
+    img {
+      width: 88px;
+      height: 88px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 3px solid var(--lightgray);
+      margin: 0 0 0.75rem;
+    }
+    .mi-whoami {
+      font-family: var(--codeFont);
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+    .mi-role {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+    .mi-tagline {
+      font-family: var(--headerFont);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    a.mi-resume {
+      align-self: flex-start;
+      margin-top: 0.9rem;
+      background: var(--accent-strong);
+      color: #ffffff;
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+  }
+}
+
+// Bottom footer duplicates the sidebar links on desktop and tablet
+@media (min-width: 800px) {
+  .center > footer {
     display: none;
   }
 }

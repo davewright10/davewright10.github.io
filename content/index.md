@@ -1,49 +1,63 @@
 ---
 title: Davian Wright
+description: Davian Wright, Linux / Infrastructure Engineer. Application operations at Bank of America, a production-style RHEL 10 lab, and RHCSA in progress.
 ---
 
-```text
-[dave@rhel-prod ~]$ whoami
-Linux / Infrastructure Engineer · RHEL 10 · RHCSA in Progress
-```
+<div class="mobile-intro">
+<img src="/assets/headshot.jpg" alt="Davian Wright" width="88" height="88">
+<div class="mi-whoami">[dave@rhel-prod ~]$ whoami</div>
+<div class="mi-role">Linux / Infrastructure Engineer</div>
+<div class="mi-tagline">Learn it. Break it. Document it.</div>
+<a class="mi-resume" href="/assets/davian-wright-resume.pdf">Download Résumé</a>
+</div>
 
-<img class="headshot" src="./assets/headshot.jpg" alt="Photo of Davian Wright" width="144" height="144">
+I own two enterprise applications at **Bank of America** that serve 220,000+ employees, and I'm accountable for keeping them patched, upgraded, recoverable, and compliant: RHEL upgrades, after-hours failovers, disaster recovery tests, and vulnerability remediation.
 
-I keep enterprise systems running and compliant. As an AVP at Bank of America, I own two enterprise applications used by more than 220,000 employees and am accountable for their operations, delivery, access governance, and compliance. My work sits where operations meets risk: keeping critical systems available while proving they meet the controls that govern them. I hold the CompTIA Security+ and ISC2 CC certifications and a B.S. in Computer Science from Johnson C. Smith University.
+At home I run a **two-node RHEL 10 lab** like production. Every change goes through dev before prod, with a snapshot before and a write-up after. It's where I practice the hands-on side of what I coordinate at work.
 
-My next step is a role in Linux systems administration or infrastructure engineering. Owning applications taught me that every system is only as reliable as the infrastructure underneath it, and I want to work on that layer directly. To get there, I am preparing for the RHCSA and running a two-node RHEL 10 lab like production: every change is planned, snapshotted, tested in dev, verified, promoted, and written up.
+## From the Lab
 
-*Learn it. Break it. Document it.*
+<div class="lab-cards">
+<a class="lab-card" href="https://github.com/davewright10/rhel10-labs">
+<div class="lab-card-term">$ getfacl /srv/share<br><em>RHEL-001</em></div>
+<div class="lab-card-body">
+<div class="lab-card-tag in-progress">In progress</div>
+<div class="lab-card-title">Fundamentals File Server</div>
+<div class="lab-card-text">Users, groups, and permissions on a shared directory, built on dev and promoted to prod.</div>
+</div>
+</a>
+<a class="lab-card" href="./lab-environment">
+<div class="lab-card-term">rhel-dev <em>→</em> rhel-cont<br>VMware Fusion · aarch64</div>
+<div class="lab-card-body">
+<div class="lab-card-tag">Environment</div>
+<div class="lab-card-title">Lab Environment</div>
+<div class="lab-card-text">Two RHEL 10 nodes, key-only SSH, and a snapshot before every change.</div>
+</div>
+</a>
+</div>
 
-## Currently Focused On
-- **RHCSA (EX200):** Preparing for the exam, scheduled for January 2027.
-- **Production-style lab:** Running every change through dev, verification, and prod, with a snapshot before and a write-up after.
-- **Core Linux administration:** Building depth in users and permissions, storage, SELinux, and systemd.
+<div class="pipeline"><span class="pipeline-label">how I work</span><span>request</span><span class="arrow">→</span><span>plan</span><span class="arrow">→</span><span>snapshot</span><span class="arrow">→</span><span>dev</span><span class="arrow">→</span><span>verify</span><span class="arrow">→</span><span>prod</span><span class="arrow">→</span><span>document</span></div>
 
-<small>Last updated: November 2026</small>
+All write-ups are on [GitHub](https://github.com/davewright10/rhel10-labs).
 
-## How I Work
-Every change in my lab follows the same path a production change would. No step gets skipped, even for a one-line config edit.
+## Experience
 
-`Request` → `Plan` → `Snapshot` → `Dev` → `Verify` → `Prod` → `Document`
+<div class="xp current">
+<div class="xp-date">FEB 2025 — NOW</div>
+<div class="xp-body">
+<div class="xp-title">Analyst II (AVP), Technology Delivery · Bank of America</div>
+<div class="xp-text">Own operations and compliance for two enterprise applications. Led a migration of five on-premises database servers to DBaaS; coordinate RHEL upgrades, failovers, and disaster recovery tests.</div>
+<div class="xp-tags"><span>RHEL</span><span>Disaster Recovery</span><span>Patching</span><span>DBaaS</span></div>
+</div>
+</div>
+<div class="xp">
+<div class="xp-date">JUL 2023 — FEB 2025</div>
+<div class="xp-body">
+<div class="xp-title">Analyst I (Officer), Technology Delivery · Bank of America</div>
+<div class="xp-text">Tested and documented 200+ Windows 11 readiness remediation actions, over 40% of the team's total.</div>
+</div>
+</div>
 
-1. **Request:** Define what is needed and why, with acceptance criteria I can test.
-2. **Plan:** Write out the exact commands, the expected result, and the rollback steps.
-3. **Snapshot:** Snapshot both nodes so any change can be undone in minutes.
-4. **Dev:** Make the change on `rhel-dev` first.
-5. **Verify:** Prove each acceptance criterion with command output, and confirm the change survives a reboot.
-6. **Prod:** Promote the same change to `rhel-cont` and verify it again.
-7. **Document:** Write it up: what was done, what broke, the root cause, and the fix.
+[View full résumé →](./resume)
 
-## Labs
-Each write-up covers the requirement, the commands and configuration, what broke, the root cause, and how I verified the fix.
-
-| Lab | Status |
-|---|---|
-| [RHEL-001: Fundamentals File Server](https://github.com/davewright10/rhel10-labs) | In Progress |
-
-All labs are available on [GitHub](https://github.com/davewright10/rhel10-labs).
-
----
-
-<small>This is a personal site. The views and work shared here are my own and do not represent any current or former employer.</small>
+<div class="site-note">This is a personal site. The views and work shared here are my own and do not represent any current or former employer.</div>
