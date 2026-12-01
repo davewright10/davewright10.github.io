@@ -1,7 +1,7 @@
 ---
 socialImage: assets/og-card.png
 title: Davian Wright
-description: Davian Wright, Linux / Infrastructure Engineer. Application operations at Bank of America, a production-style RHEL 10 lab, and RHCSA in progress.
+description: Davian Wright, Linux / Infrastructure Engineer. Application operations at a Fortune 50 company, a production-style RHEL 10 lab, and RHCSA in progress.
 ---
 
 <div class="mobile-intro">
@@ -12,7 +12,7 @@ description: Davian Wright, Linux / Infrastructure Engineer. Application operati
 <a class="mi-resume" href="/assets/davian-wright-resume.pdf">Download Résumé</a>
 </div>
 
-I own two enterprise applications at **Bank of America** that serve 220,000+ employees, and I'm accountable for keeping them patched, upgraded, recoverable, and compliant: RHEL upgrades, after-hours failovers, disaster recovery tests, and vulnerability remediation.
+I own two enterprise applications at a **Fortune 50 company** that serve 220,000+ employees, and I'm accountable for keeping them patched, upgraded, recoverable, and compliant: RHEL upgrades, after-hours failovers, disaster recovery tests, and vulnerability remediation.
 
 At home I run a **two-node RHEL 10 lab** like production. Every change goes through dev before prod, with a snapshot before and a write-up after. It's where I practice the hands-on side of what I coordinate at work.
 
@@ -44,7 +44,7 @@ At home I run a **two-node RHEL 10 lab** like production. Every change goes thro
 <div class="xp current">
 <div class="xp-date">FEB 2025 — NOW</div>
 <div class="xp-body">
-<div class="xp-title">Analyst II (AVP), Technology Delivery · Bank of America</div>
+<div class="xp-title">Analyst II (AVP), Technology Delivery · Fortune 50 Company</div>
 <div class="xp-text">Application owner for two enterprise platforms. Work with infrastructure teams on RHEL OS upgrades and patch cycles, lead and coordinate after-hours production failovers and disaster recovery tests, and oversaw the migration of five on-premises database servers to Database-as-a-Service (DBaaS).</div>
 <div class="xp-tags"><span>RHEL Upgrades &amp; Patching</span><span>Production Failovers</span><span>Disaster Recovery Testing</span><span>Vulnerability Remediation</span><span>Change Coordination</span></div>
 </div>
@@ -52,7 +52,7 @@ At home I run a **two-node RHEL 10 lab** like production. Every change goes thro
 <div class="xp">
 <div class="xp-date">JUL 2023 — FEB 2025</div>
 <div class="xp-body">
-<div class="xp-title">Analyst I (Officer), Technology Delivery · Bank of America</div>
+<div class="xp-title">Analyst I (Officer), Technology Delivery · Fortune 50 Company</div>
 <div class="xp-text">Tested and documented changes before they reached employees: 200+ remediation actions for the enterprise Windows 11 readiness effort, over 40% of the team's total, and 20 biweekly releases of an internal IT support portal.</div>
 <div class="xp-tags"><span>Windows 11 Readiness</span><span>Release Testing</span><span>QA &amp; Defect Reporting</span><span>Technical Documentation</span></div>
 </div>
