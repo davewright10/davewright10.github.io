@@ -44,7 +44,7 @@ At home I run a **two-node RHEL 10 lab** like production. Every change goes thro
 <div class="xp-date">FEB 2025 — NOW</div>
 <div class="xp-body">
 <div class="xp-title">Analyst II (AVP), Technology Delivery · Bank of America</div>
-<div class="xp-text">Application owner for two enterprise platforms. Work with infrastructure teams on RHEL OS upgrades and patch cycles, run point on after-hours production failovers and disaster recovery tests, and led the migration of five on-premises database servers to Database-as-a-Service (DBaaS).</div>
+<div class="xp-text">Application owner for two enterprise platforms. Work with infrastructure teams on RHEL OS upgrades and patch cycles, lead and coordinate after-hours production failovers and disaster recovery tests, and oversaw the migration of five on-premises database servers to Database-as-a-Service (DBaaS).</div>
 <div class="xp-tags"><span>RHEL Upgrades &amp; Patching</span><span>Production Failovers</span><span>Disaster Recovery Testing</span><span>Vulnerability Remediation</span><span>Change Coordination</span></div>
 </div>
 </div>
@@ -52,7 +52,7 @@ At home I run a **two-node RHEL 10 lab** like production. Every change goes thro
 <div class="xp-date">JUL 2023 — FEB 2025</div>
 <div class="xp-body">
 <div class="xp-title">Analyst I (Officer), Technology Delivery · Bank of America</div>
-<div class="xp-text">Tested and documented 200+ remediation actions for the enterprise Windows 11 readiness effort, over 40% of the team's total, and ran the effort's Kanban board while a teammate was out. Tested 20 biweekly releases of an enterprise IT support portal, catching defects before they reached production.</div>
+<div class="xp-text">Tested and documented changes before they reached employees: 200+ remediation actions for the enterprise Windows 11 readiness effort, over 40% of the team's total, and 20 biweekly releases of an internal IT support portal.</div>
 <div class="xp-tags"><span>Windows 11 Readiness</span><span>Release Testing</span><span>QA &amp; Defect Reporting</span><span>Technical Documentation</span></div>
 </div>
 </div>
