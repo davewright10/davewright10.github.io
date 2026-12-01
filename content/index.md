@@ -7,6 +7,8 @@ title: Davian Wright
 Linux / Infrastructure Engineer · RHEL 10 · RHCSA in Progress
 ```
 
+<img class="headshot" src="./assets/headshot.jpg" alt="Photo of Davian Wright" width="144" height="144">
+
 I keep enterprise systems running and compliant. As an AVP at Bank of America, I own two enterprise applications used by more than 220,000 employees and am accountable for their operations, delivery, access governance, and compliance. My work sits where operations meets risk: keeping critical systems available while proving they meet the controls that govern them. I hold the CompTIA Security+ and ISC2 CC certifications and a B.S. in Computer Science from Johnson C. Smith University.
 
 My next step is a role in Linux systems administration or infrastructure engineering. Owning applications taught me that every system is only as reliable as the infrastructure underneath it, and I want to work on that layer directly. To get there, I am preparing for the RHCSA and running a two-node RHEL 10 lab like production: every change is planned, snapshotted, tested in dev, verified, promoted, and written up.

@@ -89,3 +89,23 @@ article img {
     margin-top: 2rem;
   }
 }
+
+// ---------- Homepage headshot ----------
+article img.headshot {
+  float: right;
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0.25rem 0 1rem 1.5rem;
+  border: 2px solid var(--lightgray);
+}
+@media all and #{$mobile} {
+  article img.headshot {
+    float: none;
+    display: block;
+    width: 112px;
+    height: 112px;
+    margin: 0.5rem auto 1.25rem;
+  }
+}
