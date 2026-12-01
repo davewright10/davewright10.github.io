@@ -1,5 +1,5 @@
 ---
-title: Dave Wright
+title: Davian Wright
 ---
 
 ```text
@@ -25,22 +25,20 @@ Every change in my lab follows the same path a production change would. No step 
 
 `Request` → `Plan` → `Snapshot` → `Dev` → `Verify` → `Prod` → `Document`
 
-| Step | What Happens |
-|---|---|
-| **1. Request** | Define what is needed and why, with acceptance criteria I can test. |
-| **2. Plan** | Write out the exact commands, the expected result, and the rollback steps. |
-| **3. Snapshot** | Snapshot both nodes so any change can be undone in minutes. |
-| **4. Dev** | Make the change on `rhel-dev` first. |
-| **5. Verify** | Prove each acceptance criterion with command output, and confirm the change survives a reboot. |
-| **6. Prod** | Promote the same change to `rhel-cont` and verify it again. |
-| **7. Document** | Write it up: what was done, what broke, the root cause, and the fix. |
+1. **Request:** Define what is needed and why, with acceptance criteria I can test.
+2. **Plan:** Write out the exact commands, the expected result, and the rollback steps.
+3. **Snapshot:** Snapshot both nodes so any change can be undone in minutes.
+4. **Dev:** Make the change on `rhel-dev` first.
+5. **Verify:** Prove each acceptance criterion with command output, and confirm the change survives a reboot.
+6. **Prod:** Promote the same change to `rhel-cont` and verify it again.
+7. **Document:** Write it up: what was done, what broke, the root cause, and the fix.
 
 ## Labs
 Each write-up covers the requirement, the commands and configuration, what broke, the root cause, and how I verified the fix.
 
-| Date | Lab | Status |
-|---|---|---|
-| — | [RHEL-001: Fundamentals File Server](https://github.com/davewright10/rhel10-labs) | In Progress |
+| Lab | Status |
+|---|---|
+| [RHEL-001: Fundamentals File Server](https://github.com/davewright10/rhel10-labs) | In Progress |
 
 All labs are available on [GitHub](https://github.com/davewright10/rhel10-labs).
 

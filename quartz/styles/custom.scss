@@ -53,3 +53,39 @@ article th {
 article {
   max-width: 46rem;
 }
+
+// ---------- Mobile ----------
+// Keep inline code (pipeline chips, hostnames) whole; lines wrap between them
+article :not(pre) > code {
+  white-space: nowrap;
+  display: inline-block;
+  margin: 0.15rem 0;
+}
+
+// Code blocks wrap instead of forcing sideways scrolling
+article pre > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+// Tables scroll inside their own box instead of breaking the page width
+article .table-container {
+  overflow-x: auto;
+}
+
+// Images never wider than the screen
+article img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media all and #{$mobile} {
+  article th,
+  article td {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.9rem;
+  }
+  article h2 {
+    margin-top: 2rem;
+  }
+}
