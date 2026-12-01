@@ -47,7 +47,7 @@ All write-ups are on [GitHub](https://github.com/davewright10/rhel10-labs).
 <div class="xp-body">
 <div class="xp-title">Analyst II (AVP), Technology Delivery · Bank of America</div>
 <div class="xp-text">Own operations and compliance for two enterprise applications. Led a migration of five on-premises database servers to DBaaS; coordinate RHEL upgrades, failovers, and disaster recovery tests.</div>
-<div class="xp-tags"><span>RHEL</span><span>Disaster Recovery</span><span>Patching</span><span>DBaaS</span></div>
+<div class="xp-tags"><span>RHEL Upgrades &amp; Patching</span><span>Production Failovers</span><span>Disaster Recovery Testing</span><span>Vulnerability Remediation</span><span>Least Privilege</span><span>Change Coordination</span></div>
 </div>
 </div>
 <div class="xp">
@@ -55,6 +55,7 @@ All write-ups are on [GitHub](https://github.com/davewright10/rhel10-labs).
 <div class="xp-body">
 <div class="xp-title">Analyst I (Officer), Technology Delivery · Bank of America</div>
 <div class="xp-text">Tested and documented 200+ Windows 11 readiness remediation actions, over 40% of the team's total.</div>
+<div class="xp-tags"><span>Windows 11 Readiness</span><span>Release Testing</span><span>QA &amp; Defect Reporting</span><span>Technical Documentation</span></div>
 </div>
 </div>
 
