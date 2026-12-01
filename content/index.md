@@ -1,4 +1,5 @@
 ---
+socialImage: assets/og-card.png
 title: Davian Wright
 description: Davian Wright, Linux / Infrastructure Engineer. Application operations at Bank of America, a production-style RHEL 10 lab, and RHCSA in progress.
 ---

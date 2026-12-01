@@ -1,4 +1,5 @@
 ---
+socialImage: assets/og-card.png
 title: Lab Notes
 ---
 
