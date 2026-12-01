@@ -2,27 +2,82 @@
 title: Resume
 ---
 
-A downloadable version of my résumé is coming soon. Until then, my full experience is on [LinkedIn](https://www.linkedin.com/in/davianw).
+**Davian Wright**  
+Charlotte, NC · Open to relocation  
+[Email](mailto:dwright2198@gmail.com) · [LinkedIn](https://www.linkedin.com/in/davianw) · [GitHub](https://github.com/davewright10)
 
-%% WHEN THE PDF IS READY:
-1. Put the file at content/assets/Davian-Wright-Resume.pdf
-2. Replace the paragraph above with:
-   Download my résumé: [Davian Wright – Résumé (PDF)](./assets/Davian-Wright-Resume.pdf)
-3. Use the public version only: no internal metrics and no internal tool names. %%
+**[Download résumé (PDF)](./assets/Davian-Wright-Resume.pdf)**
+
+---
+
+## Experience
+
+### Bank of America
+
+*Analyst II (AVP), Technology Delivery · Charlotte, NC · Feb 2025 – Present*
+
+- Own operations, delivery, and compliance for two enterprise applications serving 220,000+ employees
+- Coordinate after-hours production failovers, patching, and major version upgrades for both applications
+- Oversaw RHEL OS upgrades, patching, and EFS mount decommissioning for the RHEL-hosted application, validating the environment after each change
+- Led the migration of five on-premises database servers to cloud Database-as-a-Service (DBaaS) through completion, and documented its LDAP group and service account setup
+- Coordinated and documented three disaster recovery tests, validating recovery readiness for 220,000+ users
+- Own 38 service accounts with zero lapses, coordinating annual password rotations and recertifications and enforcing least privilege
+- Triage, resolve, and escalate incident and support tickets; drive certificate renewals and vulnerability remediation
+- Run quarterly user and database access reviews, producing the audit evidence behind both applications' compliance
+- Documented every application in the organization and its technical capabilities as capability manager for the technology blueprint
+
+*Analyst I (Officer), Technology Delivery · Charlotte, NC · Jul 2023 – Feb 2025*
+
+- Tested and documented 200+ Windows 11 readiness remediation actions, over 40% of the team's total
+- Ran the Windows 11 readiness Kanban board during a teammate's absence with no handoff gap
+- Tested 20 biweekly releases of an enterprise IT support portal, catching defects before production
+
+---
+
+## Home Lab
+
+### RHEL 10 Production-Style Lab
+
+*Sep 2026 – Present*
+
+- Built a two-node RHEL 10 environment (dev and prod) in VMware Fusion with LVM/XFS storage
+- Run every change like production: acceptance criteria, rollback plan, snapshots, build on dev, verify with a reboot test, promote to prod
+- Configured key-only SSH with passphrase-protected Ed25519 keys and a non-root sudo admin account
+- Document each lab (requirement, commands, root cause, verification) in a public GitHub repo, [rhel10-labs](https://github.com/davewright10/rhel10-labs)
+
+Full setup and change rules: [Lab Environment](./lab-environment).
+
+---
 
 ## Certifications
 
-| Certification | Issuer | Status |
-|---|---|---|
-| Security+ | CompTIA | ✓ Earned |
-| Certified in Cybersecurity (CC) | ISC2 | ✓ Earned |
-| RHCSA (EX200) | Red Hat | In Progress · Exam January 2027 |
+| Certification | Status |
+|---|---|
+| Red Hat Certified System Administrator (RHCSA, RHEL 10) | In Progress, Exam Jan 2027 |
+| CompTIA Security+ | Earned |
+| ISC2 Certified in Cybersecurity (CC) | Earned |
+
+---
 
 ## Education
 
-| Degree | School |
-|---|---|
-| B.S. in Computer Science, Minor in Cybersecurity | Johnson C. Smith University |
+**Western Governors University**  
+M.S., Cybersecurity (In Progress)
+
+**Johnson C. Smith University**  
+B.S., Computer Science; Minor in Cybersecurity (May 2023)
+
+---
+
+## Skills
+
+**Linux & Virtualization:** RHEL 10 · VMware Fusion (provisioning, cloning, snapshots) · LVM/XFS · SSH key authentication · sudo · dnf patching · Windows 10/11
+
+**Operations:** change and rollback planning · production failovers · disaster recovery testing · incident triage · certificate renewals · vulnerability remediation · access reviews · service account management
+
+**Tools:** Git · GitHub · JIRA · Confluence · Kanban
+
+**Working Familiarity:** Apache · Tomcat · MySQL · SQL Server
 
 ---
 
