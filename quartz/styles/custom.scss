@@ -109,3 +109,58 @@ article img.headshot {
     margin: 0.5rem auto 1.25rem;
   }
 }
+
+// ---------- Resume header ----------
+article .resume-header {
+  border: 1px solid var(--lightgray);
+  border-left: 3px solid var(--secondary);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  margin: 0.5rem 0 1.5rem;
+
+  .rh-role {
+    font-family: var(--headerFont);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+  .rh-meta {
+    font-family: var(--codeFont);
+    font-size: 0.85rem;
+    color: var(--gray);
+    margin-top: 0.2rem;
+  }
+  .rh-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.1rem;
+    margin-top: 1rem;
+  }
+  a {
+    background: none;
+    padding: 0;
+    font-weight: 600;
+  }
+  a.rh-download {
+    background: var(--secondary);
+    color: var(--light);
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    &::before {
+      content: "↓ ";
+    }
+    &:hover {
+      opacity: 0.88;
+    }
+  }
+  a.rh-link {
+    color: var(--darkgray);
+    &:hover {
+      color: var(--secondary);
+    }
+  }
+  .external-icon {
+    display: none;
+  }
+}

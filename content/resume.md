@@ -1,14 +1,18 @@
 ---
 title: Resume
+description: Résumé of Davian Wright, Linux / Infrastructure Engineer. Application operations at Bank of America, a production-style RHEL 10 lab, and RHCSA in progress.
 ---
 
-**Davian Wright**  
-Charlotte, NC · Open to relocation  
-[Email](mailto:dwright2198@gmail.com) · [LinkedIn](https://www.linkedin.com/in/davianw) · [GitHub](https://github.com/davewright10)
-
-**[Download résumé (PDF)](./assets/Davian-Wright-Resume.pdf)**
-
----
+<div class="resume-header">
+<div class="rh-role">Linux / Infrastructure Engineer</div>
+<div class="rh-meta">RHCSA in progress · Charlotte, NC · Open to relocation</div>
+<div class="rh-actions">
+<a class="rh-download" href="./assets/davian-wright-resume.pdf" download="Davian-Wright-Resume.pdf">Download PDF</a>
+<a class="rh-link" href="mailto:dwright2198@gmail.com">Email</a>
+<a class="rh-link" href="https://www.linkedin.com/in/davianw">LinkedIn</a>
+<a class="rh-link" href="https://github.com/davewright10">GitHub</a>
+</div>
+</div>
 
 ## Experience
 
