@@ -14,6 +14,16 @@ description: Résumé of Davian Wright, Linux / Infrastructure Engineer. Applica
 </div>
 </div>
 
+## Summary
+
+I own two enterprise applications at Bank of America that serve 220,000+ employees, and I'm accountable for keeping them patched, upgraded, recoverable, and compliant. For the RHEL-hosted application, I coordinate OS upgrades and patch cycles with infrastructure teams. Across both, I drive vulnerability remediation and coordinate after-hours production failovers and disaster recovery tests. Most recently, I led the migration of five on-premises database servers to Database-as-a-Service (DBaaS).
+
+Outside of work, I run a two-node RHEL 10 lab where I practice the hands-on side of what I coordinate at work: SSH key authentication, sudo administration, dnf patching, and snapshot-based rollback, with every change tested on dev before it reaches prod. It's also how I'm preparing for the RHCSA. I hold CompTIA Security+ and ISC2 CC, and I'm working toward an M.S. in Cybersecurity and Information Assurance at WGU.
+
+I'm looking for Linux systems administration roles with defense employers that sponsor security clearances. I'm a U.S. citizen, clearance-eligible, and open to relocation.
+
+**Focus areas:** Linux (RHEL) · Patch & Vulnerability Management · Change Management · Disaster Recovery · Application Operations
+
 ## Experience
 
 ### Bank of America
@@ -66,7 +76,7 @@ Full setup and change rules: [Lab Environment](./lab-environment).
 ## Education
 
 **Western Governors University**  
-M.S., Cybersecurity (In Progress)
+M.S., Cybersecurity and Information Assurance (In Progress)
 
 **Johnson C. Smith University**  
 B.S., Computer Science; Minor in Cybersecurity (May 2023)
@@ -81,7 +91,6 @@ B.S., Computer Science; Minor in Cybersecurity (May 2023)
 
 **Tools:** Git · GitHub · JIRA · Confluence · Kanban
 
-**Working Familiarity:** Apache · Tomcat · MySQL · SQL Server
 
 ---
 
