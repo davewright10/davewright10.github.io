@@ -47,7 +47,7 @@ All write-ups are on [GitHub](https://github.com/davewright10/rhel10-labs).
 <div class="xp-body">
 <div class="xp-title">Analyst II (AVP), Technology Delivery · Bank of America</div>
 <div class="xp-text">Own operations and compliance for two enterprise applications. Led a migration of five on-premises database servers to DBaaS; coordinate RHEL upgrades, failovers, and disaster recovery tests.</div>
-<div class="xp-tags"><span>RHEL Upgrades &amp; Patching</span><span>Production Failovers</span><span>Disaster Recovery Testing</span><span>Vulnerability Remediation</span><span>Least Privilege</span><span>Change Coordination</span></div>
+<div class="xp-tags"><span>RHEL Upgrades &amp; Patching</span><span>Production Failovers</span><span>Disaster Recovery Testing</span><span>Vulnerability Remediation</span><span>Change Coordination</span></div>
 </div>
 </div>
 <div class="xp">
