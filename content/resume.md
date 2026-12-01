@@ -1,5 +1,7 @@
 ---
 title: Resume
+aliases:
+  - contact
 description: Résumé of Davian Wright, Linux / Infrastructure Engineer. Application operations at Bank of America, a production-style RHEL 10 lab, and RHCSA in progress.
 ---
 
