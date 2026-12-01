@@ -71,9 +71,9 @@ B.S., Computer Science; Minor in Cybersecurity (May 2023)
 
 ## Skills
 
-**Linux & Virtualization:** RHEL 10 · VMware Fusion (provisioning, cloning, snapshots) · LVM/XFS · SSH key authentication · sudo · dnf patching · Windows 10/11
+**Linux & Virtualization:** RHEL 10 · VMware Fusion (Provisioning, Cloning, Snapshots) · LVM/XFS · SSH Key Authentication · sudo · DNF Patching · Windows 10/11
 
-**Operations:** change and rollback planning · production failovers · disaster recovery testing · incident triage · certificate renewals · vulnerability remediation · access reviews · service account management
+**Operations:** Change and Rollback Planning · Production Failovers · Disaster Recovery Testing · Incident Triage · Certificate Renewals · Vulnerability Remediation · Access Reviews · Service Account Management
 
 **Tools:** Git · GitHub · JIRA · Confluence · Kanban
 
