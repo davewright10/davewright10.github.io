@@ -536,6 +536,26 @@ article a.internal {
   }
 }
 
+// Desktop: two columns (sidebar + content), centered as one block.
+// The stock grid reserves a third column for the right sidebar (graph/backlinks/TOC),
+// which is empty on this site and pushed everything left of center.
+@media all and #{$desktop} {
+  .page > #quartz-body {
+    grid-template-columns: #{$sidePanelWidth} minmax(0, 46rem);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-sidebar-right"
+      "grid-sidebar-left grid-footer";
+    column-gap: 4rem;
+    justify-content: center;
+  }
+  .page > #quartz-body .sidebar.right {
+    display: none;
+  }
+}
+
 // Bottom footer duplicates the sidebar links on desktop and tablet
 @media (min-width: 800px) {
   .center > footer {
